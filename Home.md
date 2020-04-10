@@ -1,8 +1,8 @@
-
+## Arten von Neuronalen Netzen 
 | Thema | Nicht Fertig | Fertig |
 | :---         |     :---:      |    :---:      |
+|     | x       |      |
 | Perzeptron (P)   | x     |    |
-| Hebbsche Lernregel    | x       |       |
 | Feed Forward (FF)    | x       |      |
 | Radial basic Network (RBF)    | x       |      |
 | Deep Feed Forward (DFF)   | x      |      |
@@ -24,9 +24,28 @@
 | Generative Adversarial Network (GAN)    | x       |      |
 | Liquid State Machine   | x       |      |
 | Extreme Learning Machine (ELM)    | x       |      |
-|     | x       |      |
-|     | x       |      |
-|     | x       |      |
-|     | x       |      |
-|     | x       |      |
-|     | x       |      |
+| Echo State Network (ESN)    | x       |      |
+| Deep Residual Network (DRN)    | x       |      |
+| Kolonne Network (KN)   | x       |      |
+| Support Vector Machine (SVM)   | x       |      |
+| Neural Truing Machine (NTM)    | x       |      |
+
+## Arten Von Zellen
+
+| Thema | Nicht Fertig | Fertig |
+| :---         |     :---:      |    :---:      |
+| Backfett input Cell    | x       |      |
+| Input Cell   | x       |      |
+| Noisy Input Cell   | x       |      |
+| Hidden Cell   | x       |      |
+| Probablistic Hidden Cell   | x       |      |
+| Spiking Hiddn Cell   | x       |      |
+| Output Cell   | x       |      |
+| Match Input output Cell   | x       |      |
+| Recurrent Cell   | x       |      |
+| Memory Cell   | x       |      |
+| Different memory Cell   | x       |      |
+| Kernel   | x       |      |
+| Convolution or Pool    | x       |      |
+
+
