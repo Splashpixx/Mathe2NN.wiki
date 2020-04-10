@@ -55,6 +55,31 @@ Dabei gibt es zwischen 2 Neuronen einen Faktor:
 jetzt können wir das zeug von vorhin umschreiben
 ![alt text](https://i.ibb.co/pJyMPYB/IMG-0112.jpg)
 
+###  Propagation
+Mit Propagation meint man dass man das netz Testet, also vom input layer über den hin layer bis zum Output layer  
+Die Propagation kann man in 4 schritte aufteilen
+
+1. Eingabe wird in den Input-Layer kopiert
+2. Für jeden Hidden-Layer wird beginnend mit dem ersten, für jedes enthaltene Neuron mit der Vorschrift aus die Ausgabe bestimmt. Dabei dient die Ausgabe der berechneten Schicht als Eingabe der nächsten Schicht
+3. Es wird für jedes Neuron im Output- Layer mit die Ausgabe bestimmt. Die Eingaben für die Berechnung sind entweder die berechnete Ausgabe des letzten Hidden-Layers, oder in einem einschichtigen Perzeptron die Werte des Input-Layers
+4. Zuletzt kann die Netzausgabe am Output-Layer abgelesen werden.
+
+## Und wie lernt das netz jetzt ?
+Das Lernen in einem Perzeptron-Netz geschieht über die Manipulation der Gewichtungenmatrix. Da eine willkürliche Belegung der einzelnen Gewichte mit Sicherheit kein befriedigendes Ergebnis verspricht, muss mit System vorgegangen werden.  
+
+### Fehler
+Der Fehler des Netzes quantifitiert die Abweichung der tatsächlichen Netzausgabe zu einer gewünschten oder erwarteten Netzausgabe, nachdem die zugehörige Eingabe durch das Netz propagiert wurde. Als klassische Abweichungs- oder Fehlerfunktion wird der quadratische Fehler SSE (Sum of Square Error ) eingesetzt.  
+![alt text](https://i.ibb.co/6YCLym1/IMG-DA8-D14-D39-C8-E-1.jpg)  
+wobei pi den erwarteten Wert für das Output-Neuron ui und oi dessen tatsächlichen Wert angibt.  
+Da ein Perzeptron i.d.R. nicht nur eine, sondern mehrere Eingaben kennen soll, wird Fehlerfunktion etwas erweitert  
+Dafür ist T die Menge der Trainingsdatensätze
+- oi(t) meint den Wert des Ausgabe Neurons ui, nachdem der Datensatz durch das Netz propagiert wurde
+- pi(t) meint den erwarteten output wert der output neurons ui nach propagation von t.
+somit ergibt sich
+![alt text](https://i.ibb.co/GQ0V8n0/SSEt.jpg)
+
+
+
 ## Mehrlagiges Perzeptron
 
 ### Quellen
