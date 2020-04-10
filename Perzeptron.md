@@ -78,9 +78,22 @@ Dafür ist T die Menge der Trainingsdatensätze
 somit ergibt sich
 ![alt text](https://i.ibb.co/GQ0V8n0/SSEt.jpg)
 
+Das Ziel des Lernens ist nun, Fehler zu minimieren, denn je geringer der Fehlerwert ist, desto ähnlicher ist die tatsächliche Netzausgabe der erwarteten Netzausgabe.
+Bei Perzeptronen verwendet man einen angestrebten minimalen Fehler- wert, der als ξ(Xi) bezeichnet wird.
+Das Netz wird dann solange mit der Trainingsmenge T trainiert bis gilt SSEt ≤ ξ
 
+### Delta-Regel
+Die Delta-Regel oder auch Perzeptron-Lernregel ist nur für einschichtige Perzeptronen definiert. Die Delta-Regel berechnet eine Veränderung von Gewichtungen anhand des Einflusses der an der Verbindung beteiligten Neuronen auf den Fehler. Die Gewichtungsänderungen ergeben sich wie folgt:
+1. Eine Eingabe dessen Ausgabe bekannt ist wird  durch das netz propagiert
+2. Für jedes Ausgabe-Neuron Uj wird δj (Delta) berechnet: δj = (pj - oj)
+3. Die Gewichtungsänderung ∆wij für je- de Gewichtung ergibt sich nun aus: ∆wie = δj oi ε, 
+dabei ist ε ∈ R die sogenannte Lernrate, welche die Intensität des Trainings angibt. Die Gewichtungsanpassung selbst geschieht letztendlich durch:
+Wij^neu = Wij + ∆Wij
 
-## Mehrlagiges Perzeptron
+## Bias-Neuron
+Ein Bias-Neuron ist kein Neuron im eigentlichen Sinne, sondern hat immer einen konstanten Wert und kann jedem Nicht-Output-Layer beigefügt werden.
+Da- durch, dass ein Bias-Neuron immer kon- stant ist, aber trotzdem variable Gewich- tungen hat, fungiert es als dynamischer Schwellenwert und kann die Ausgabe dadurch positiv beeinflussen.
+Bias-Neuroren haben keine Eingänge, kön- nen also nicht das Ziel einer Verbindung sein
 
 ### Quellen
 
