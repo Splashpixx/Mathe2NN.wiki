@@ -33,18 +33,18 @@
 
 | Thema | Nicht Fertig | Fertig |
 | :---         |     :---:      |    :---:      |
-| Backfett input Cell    | x       |      |
-| Input Cell   | x       |      |
-| Noisy Input Cell   | x       |      |
-| Hidden Cell   | x       |      |
-| Probablistic Hidden Cell   | x       |      |
-| Spiking Hiddn Cell   | x       |      |
-| Output Cell   | x       |      |
-| Match Input output Cell   | x       |      |
-| Recurrent Cell   | x       |      |
-| Memory Cell   | x       |      |
-| Different memory Cell   | x       |      |
-| Kernel   | x       |      |
-| Convolution or Pool    | x       |      |
+| [Backfett input Cell](https://github.com/Splashpixx/Mathe2NN/wiki/Zellen#backfed-input-cell)    | x       |      |
+| [Input Cell](https://github.com/Splashpixx/Mathe2NN/wiki/Zellen#input-cell)   | x       |      |
+)   | x       |      |
+| [Hidden Cell]()   | x       |      |
+| [Probablistic Hidden Cell]()  | x       |      |
+| [Spiking Hiddn Cell]()   | x       |      |
+| [Output Cell]()   | x       |      |
+| [Match Input output Cell]()   | x       |      |
+| [Recurrent Cell]()   | x       |      |
+| [Memory Cell]()   | x       |      |
+| [Different memory Cell]()   | x       |      |
+| [Kernel]()   | x       |      |
+| [Convolution or Pool]()    | x       |      |
 
 
