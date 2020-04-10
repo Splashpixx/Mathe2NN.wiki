@@ -47,6 +47,14 @@ des Weiteren ist C^j die Menge der Neuronen die uj als Eingang haben:
 C^j = {K|(j,k) element C } 
 ![alt text](https://i.ibb.co/ssq8204/IMG-F87-C33-C9-BE41-1-2.jpg)
  
+### Gewichtung der einzelnen Perzeptronen
+Die Informationen die ein Perzeptionen-Netz enthält, wird in form von Faktoren kodier.  
+Dabei gibt es zwischen 2 Neuronen einen Faktor:
+![alt text](https://i.ibb.co/Zxjvg04/Bildschirmfoto-2020-04-10-um-19-52-58.png)
+
+jetzt können wir das zeug von vorhin umschreiben
+![alt text](https://i.ibb.co/pJyMPYB/IMG-0112.jpg)
+
 ## Mehrlagiges Perzeptron
 
 ### Quellen
