@@ -30,7 +30,7 @@
 | Support Vector Machine (SVM)   | x       |      |
 | Neural Truing Machine (NTM)    | x       |      |
 
-## Arten Von Zellen
+## [Arten von Zellen](https://github.com/Splashpixx/Mathe2NN/wiki/Zellen)
 
 | Thema | Nicht Fertig | Fertig |
 | :---         |     :---:      |    :---:      |
