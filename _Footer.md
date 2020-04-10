@@ -1,1 +1,1 @@
-- Mathe 2 Neurone Netze  | Domenic Wolf | SS2020
+ Mathe 2 Neurone Netze  | Domenic Wolf | SS2020
