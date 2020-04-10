@@ -33,18 +33,18 @@
 
 | Thema | Nicht Fertig | Fertig |
 | :---         |     :---:      |    :---:      |
-| [Backfett input Cell](https://github.com/Splashpixx/Mathe2NN/wiki/Zellen#backfed-input-cell)    | x       |      |
-| [Input Cell](https://github.com/Splashpixx/Mathe2NN/wiki/Zellen#input-cell)   | x       |      |
-| [Noisy input cell](https://github.com/Splashpixx/Mathe2NN/wiki/Zellen#noisy-input-cell)| x       |      |
-| [Hidden Cell](https://github.com/Splashpixx/Mathe2NN/wiki/Zellen#hidden-cell)   | x       |      |
-| [Probablistic Hidden Cell](https://github.com/Splashpixx/Mathe2NN/wiki/Zellen#probablistic-hidden-cell)  | x       |      |
-| [Spiking Hiddn Cell](https://github.com/Splashpixx/Mathe2NN/wiki/Zellen#spiking-hidden-cell)   | x       |      |
-| [Output Cell](https://github.com/Splashpixx/Mathe2NN/wiki/Zellen#output-cell)   | x       |      |
-| [Match Input output Cell](https://github.com/Splashpixx/Mathe2NN/wiki/Zellen#match-input-output-cell)   | x       |      |
-| [Recurrent Cell](https://github.com/Splashpixx/Mathe2NN/wiki/Zellen#recurrent-cell)   | x       |      |
-| [Memory Cell](https://github.com/Splashpixx/Mathe2NN/wiki/Zellen#memory-cell)   | x       |      |
-| [Different memory Cell](https://github.com/Splashpixx/Mathe2NN/wiki/Zellen#different-memory-cell)   | x       |      |
+| [Backfett input Cell](https://github.com/Splashpixx/Mathe2NN/wiki/Zellen#backfed-input-cell)    |        | x     |
+| [Input Cell](https://github.com/Splashpixx/Mathe2NN/wiki/Zellen#input-cell)   |        | x     |
+| [Noisy input cell](https://github.com/Splashpixx/Mathe2NN/wiki/Zellen#noisy-input-cell)|        | x     |
+| [Hidden Cell](https://github.com/Splashpixx/Mathe2NN/wiki/Zellen#hidden-cell)   |        | x     |
+| [Probablistic Hidden Cell](https://github.com/Splashpixx/Mathe2NN/wiki/Zellen#probablistic-hidden-cell)  |        | x     |
+| [Spiking Hiddn Cell](https://github.com/Splashpixx/Mathe2NN/wiki/Zellen#spiking-hidden-cell)   |        |  x    |
+| [Output Cell](https://github.com/Splashpixx/Mathe2NN/wiki/Zellen#output-cell)   |        | x     |
+| [Match Input output Cell](https://github.com/Splashpixx/Mathe2NN/wiki/Zellen#match-input-output-cell)   |        | x    |
+| [Recurrent Cell](https://github.com/Splashpixx/Mathe2NN/wiki/Zellen#recurrent-cell)   |        | x     |
+| [Memory Cell](https://github.com/Splashpixx/Mathe2NN/wiki/Zellen#memory-cell)   |        | x     |
+| [Different memory Cell](https://github.com/Splashpixx/Mathe2NN/wiki/Zellen#different-memory-cell)   |        | x     |
 | [Kernel](https://github.com/Splashpixx/Mathe2NN/wiki/Zellen#kernel)   | x       |      |
-| [Convolution or Pool](https://github.com/Splashpixx/Mathe2NN/wiki/Zellen#convolution-or-pool)    | x       |      |
+| [Convolution or Pool](https://github.com/Splashpixx/Mathe2NN/wiki/Zellen#convolution-or-pool)    |        | x     |
 
 
