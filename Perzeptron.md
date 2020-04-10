@@ -27,6 +27,25 @@ Für die Vernetzung der einzelnen Neuronen benötigt man verschiedene arten von 
 - Output Layer: Präsentiert die Netzausgabe
 - Hidden-Layer: Verarbeitet den input 
 ![alt text](https://i.ibb.co/BsVT7rW/Bildschirmfoto-2020-04-10-um-18-40-53.png)
+
+### Formale Notation
+
+Als erstes bezieht wir die Menge der Neuronen (Auch units genannt)  
+U = {u1, u2, ..., un}  
+
+Entsprechend der unterschiedlichen Arten von Layern definieren wir zusätzlich  
+- Ui = Menge der Eingabeneuronen
+- Uh = Menge der Hidden Neurons
+- Uo = Menge der Ausgabe Neuronen
+
+Die Verbindungen zwischen den Neuronen werden in der Menge C (Connections) erfasst:  
+C = {(i,j)|ui -> uj}  
+dabei ist -> "vorwärts verbun- den mit"  
+Als nächstes Def. wir Cj als die Menge der Neuronen, die Eingang von Uj sind:
+Cj = {i|(i,j) element C}  
+des Weiteren ist C^j die Menge der Neuronen die uj als Eingang haben:
+C^j = {K|(j,k) element C } 
+![alt text](https://i.ibb.co/ssq8204/IMG-F87-C33-C9-BE41-1-2.jpg)
  
 ## Mehrlagiges Perzeptron
 
