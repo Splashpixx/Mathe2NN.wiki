@@ -1,9 +1,9 @@
 # Zellen
 
 
-## backfed input Cell
+## Backfed input Cell
 
-## input Cell
+## Input Cell
 
 ## Noisy input Cell
 
