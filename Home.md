@@ -1,7 +1,7 @@
 ## Arten von Neuronalen Netzen 
 | Thema | Nicht Fertig | Fertig |
 | :---         |     :---:      |    :---:      |
-| Perzeptron (P)   | x     |    |
+| [Perzeptron (P)](https://github.com/Splashpixx/Mathe2NN/wiki/Perzeptron)   |      | x   |
 | Feed Forward (FF)    | x       |      |
 | Radial basic Network (RBF)    | x       |      |
 | Deep Feed Forward (DFF)   | x      |      |
