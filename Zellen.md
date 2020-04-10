@@ -34,7 +34,6 @@ Wird in GRU-Designs (Gated Recurrent Unit) als Methode zum Anwenden des historis
 
 ## Kernel
 
-
 ## Convolution / Pool cell
 - Übergibt das Ergebnis eines Faltungskerns multipliziert mit einem relativen Bereich der Zellen der unmittelbar vorhergehenden Schicht an die nächste Schicht
 
