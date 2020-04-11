@@ -28,6 +28,7 @@
 | Kolonne Network (KN)   | x       |      |    |
 | Support Vector Machine (SVM)   | x       |      |    |
 | Neural Truing Machine (NTM)    | x       |      |    |
+| [Convolutional Neural Network (CNN)](https://github.com/Splashpixx/Mathe2NN/wiki/Convolutional-Neural-Networks) |  | x|  |
 
 ## [Arten von Zellen](https://github.com/Splashpixx/Mathe2NN/wiki/Zellen)
 
