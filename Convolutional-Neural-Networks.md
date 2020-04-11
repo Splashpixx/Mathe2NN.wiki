@@ -20,8 +20,25 @@ K =
 
 Als Python Script würde das ganze so aussehen [Klick me](https://github.com/Splashpixx/Mathe2NN/blob/master/Programms/Python/ConvolutuonLayerExample.py)
   
+### Pooling Layer
 
+![](https://miro.medium.com/max/792/1*uoWYsCV5vBU8SHFPAPao-w.gif)
+Ähnlich wie der Convolutional Layer verkleinert der Pooling layer die Größe des Objekts.  
+Das passiert um die benötigte Rechenpower zu minimieren.   
+Es gibt 2 Varianten wie der Pooling layer angewendet werdenkann
+1. Max Pooling:
+gibt den maximalen wert des Bildes wieder, gleichzeitig hat es auch noch eine Denoiseing Funktion
+2. Average Pooling
+gibt den Durchschnitts wert des Bildes wieder
 
+over all Performt Max Pooling besser als Average Pooling
+![alt text](https://miro.medium.com/max/1000/1*KQIEqhxzICU7thjaQBfPBQ.png)
+
+## Fully Connected Layer (FC Layer)
+![alt text](https://miro.medium.com/max/1400/1*kToStLowjokojIQ7pY2ynQ.jpeg)
+
+Das Hinzufügen eines Fully Connected Layers ist eine günstige Methode zum Lernen nichtlinearer Kombinationen.  
+Der Fully Connected Layer lernt in diesem Raum eine möglicherweise nichtlineare Funktion.
 
 
 ## Quellen
