@@ -33,7 +33,7 @@ Ermöglicht im Gegensatz zur herkömmlichen rekurrenten neuron eine Art Erinneru
 
 ## Convolution / Pool Layer
 Der layer zerteilt ein bild in kleine Pixel Vektoren (24x24 -> 12x12 -> 8x8 -> 4x4)im fall eines RGB Bildes wird  es in 24x24x3 aufgeteilt.
-Eine genauere Beschreibung gibt es beim [Convolutional Neural Network(CNN)](https://github.com/Splashpixx/Mathe2NN) 
+Eine genauere Beschreibung gibt es beim [Convolutional Neural Network(CNN)](https://github.com/Splashpixx/Mathe2NN/wiki/Convolutional-Neural-Networks) 
 
 ## Quellen
 
