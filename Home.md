@@ -5,7 +5,7 @@
 | Feed Forward (FF)    | x       |      |    |
 | Radial basic Network (RBF)    | x       |      |    |
 | Deep Feed Forward (DFF)   | x      |      |    |
-| Recurrent Neural Network (RNN)    | x       |      |    |
+| Recurrent Neural Network (RNN)    |        |  x    |    |
 | Long Short Term memory (LSTM)   | x       |      |    |
 | Gated Recurrent Unit (GRU)  | x       |      |    |
 | Auto Encoder (AE)    | x       |      |    |
