@@ -11,8 +11,8 @@ Nehmen wir an wir haben ein RGB Bild, die aufgabe des CNN ist jetzt dieses Bild 
 
 ### Convolution Layer
 Unser Convolutional Layer (CL) benutzt jetzt ein Filter (Kernel) womit er das bild 'abscant' 
-![](https://miro.medium.com/max/1000/1*GcI7G-JLAQiEoCON7xFbhg.gif)
-in dem Gif hat unser Kernel eine 3x3x1 Matrix die wiefolgt aussieht 
+![](https://miro.medium.com/max/1000/1*GcI7G-JLAQiEoCON7xFbhg.gif)  
+in dem Gif hat unser Kernel eine 3x3x1 Matrix die wiefolgt aussieht  
 K =   
 1 0 1  
 0 1 0  
