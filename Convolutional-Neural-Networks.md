@@ -17,6 +17,8 @@ K =
 1 0 1  
 0 1 0  
 1 0 1  
+
+Als Python Script würde das ganze so aussehen [Klick me](https://github.com/Splashpixx/Mathe2NN/blob/master/Programms/Python/ConvolutuonLayerExample.py)
   
 
 
