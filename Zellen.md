@@ -31,7 +31,12 @@ Ermöglicht im Gegensatz zur herkömmlichen rekurrenten neuron eine Art Erinneru
 
 ## Kernel
 
-## Convolution / Pool cell
-- Übergibt das Ergebnis eines Faltungskerns multipliziert mit einem relativen Bereich der Zellen der unmittelbar vorhergehenden Schicht an die nächste Schicht
+## Convolution / Pool Layer
+Der layer zerteilt ein bild in kleine Pixel Vektoren (24x24 -> 12x12 -> 8x8 -> 4x4)im fall eines RGB Bildes wird  es in 24x24x3 aufgeteilt.
+Eine genauere Beschreibung gibt es beim [Convolutional Neural Network(CNN)](https://github.com/Splashpixx/Mathe2NN) 
 
--Aggregiert (normalerweise arithmatisch) die Ergebnisse der Zellen einer Faltungsschicht
+## Quellen
+
+- [Convolutional Neural Networks](https://towardsdatascience.com/a-comprehensive-guide-to-convolutional-neural-networks-the-eli5-way-3bd2b1164a53)
+
+
