@@ -29,6 +29,7 @@
 | Support Vector Machine (SVM)   | x       |      |    |
 | Neural Truing Machine (NTM)    | x       |      |    |
 | [Convolutional Neural Network (CNN)](https://github.com/Splashpixx/Mathe2NN/wiki/Convolutional-Neural-Networks) |  |  | x |
+| Spiking Neural Network (SVM)   |        |  x    |    |
 
 ## [Arten von Zellen](https://github.com/Splashpixx/Mathe2NN/wiki/Zellen)
 
