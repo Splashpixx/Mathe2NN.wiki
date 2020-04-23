@@ -1,28 +1,28 @@
 ## Klaas Marian
 | Lernregeln | Nicht Fertig | In Bearbeitung | Fertig | Deadline |
 | :---         |     :---:      |    :---:      |    :---:      |    :---:      |
-| Hopfield-Netz  | x     |    |    |  |  
-| Hebbregel | x       |      |    |  |
-| Deltaregel  | x       |      |    |  |
-| Backpropagation  | x      |      |    |  |
-| Competitive Learning   |  x      |      |    |  |
+| Hopfield-Netz  | x     |    |    | 29.04.2020 |  
+| Hebbregel | x       |      |    | 29.04.2020 |
+| Deltaregel  | x       |      |    | 07.05.2020 |
+| Backpropagation  | x      |      |    | 07.05.2020 |
+| Competitive Learning   |  x      |      |    | 07.05.2020 |
 
 ## Thomas
 | Zellen | Nicht Fertig | In Bearbeitung | Fertig | Deadline | 
 | :---         |     :---:      |    :---:      |    :---:      |   :---:      |
-| Input  | x     |    |    |  |
-| Output | x       |      |    |  |
-| Recurrent  | x       |      |    |  |
-| Hidden | x      |      |    |  |
-| Kernel   |  x      |      |    |  |
+| Input  | x     |    |    | 29.04.2020 |
+| Output | x       |      |    | 29.04.2020 |
+| Recurrent  | x       |      |    | 07.05.2020 |
+| Hidden | x      |      |    | 07.05.2020 |
+| Kernel   |  x      |      |    | 07.05.2020 |
 
 ## Yared Domenic
 | Netztypen | Nicht Fertig | In Bearbeitung | Fertig | Deadline |
 | :---         |     :---:      |    :---:      |    :---:      |    :---:      |
-| Kohennetze  | x     |    |    |
-| Kompetitive netze | x       |      |    |  |
-| Rekurriert Netze  | x       |      |    |   |
-| Pattern Associator  | x      |      |    |  |
+| Kohennetze  | x     |    |    | 29.04.2020 |
+| Kompetitive netze | x       |      |    |   29.04.2020 |
+| Rekurriert Netze  | x       |      |    |  07.05.2020 |
+| Pattern Associator  | x      |      |    |  07.05.2020 |
 
 ## x
 | Probleme | Nicht Fertig | In Bearbeitung | Fertig | Deadline |
