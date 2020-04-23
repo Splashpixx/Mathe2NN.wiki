@@ -1,4 +1,4 @@
-## Klaas Marian
+## Klaas Marian (Thomas)
 | Lernregeln | Nicht Fertig | In Bearbeitung | Fertig | Deadline |
 | :---         |     :---:      |    :---:      |    :---:      |    :---:      |
 | Hopfield-Netz  |      |  x  |    | 29.04.2020 |  
