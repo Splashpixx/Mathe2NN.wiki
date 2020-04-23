@@ -16,7 +16,7 @@
 | Hidden | x      |      |    |  |
 | Kernel   |  x      |      |    |  |
 
-## Yard Domenic
+## Yared Domenic
 | Netztypen | Nicht Fertig | In Bearbeitung | Fertig | Deadline |
 | :---         |     :---:      |    :---:      |    :---:      |    :---:      |
 | Kohennetze  | x     |    |    |
