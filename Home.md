@@ -21,6 +21,11 @@
 | Rekurriert Netze  | x       |      |    |
 | Pattern Associator  | x      |      |    |
 
+| Probleme | Nicht Fertig | In Bearbeitung | Fertig |
+| :---         |     :---:      |    :---:      |    :---:      |
+| Black Box  | x     |    |    |
+| Overfitting | x       |      |    |
+| Trainingssätze  | x       |      |    |
 
 
 
