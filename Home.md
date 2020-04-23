@@ -1,26 +1,25 @@
 | Lernregeln | Nicht Fertig | In Bearbeitung | Fertig |
 | :---         |     :---:      |    :---:      |    :---:      |
-|   | x     |    |    |
-|  | x       |      |    |
-|   | x       |      |    |
-|   | x      |      |    |
-|    |  x      |      |    |
+| Hopfield-Netz  | x     |    |    |
+| Hebbregel | x       |      |    |
+| Deltaregel  | x       |      |    |
+| Backpropagation  | x      |      |    |
+| Competitive Learning   |  x      |      |    |
 
 | Zellen | Nicht Fertig | In Bearbeitung | Fertig |
 | :---         |     :---:      |    :---:      |    :---:      |
-|   | x     |    |    |
-|  | x       |      |    |
-|   | x       |      |    |
-|   | x      |      |    |
-|    |  x      |      |    |
+| Input  | x     |    |    |
+| Output | x       |      |    |
+| Recurrent  | x       |      |    |
+| Hidden | x      |      |    |
+| Kernel   |  x      |      |    |
 
 | Netztypen | Nicht Fertig | In Bearbeitung | Fertig |
 | :---         |     :---:      |    :---:      |    :---:      |
-|   | x     |    |    |
-|  | x       |      |    |
-|   | x       |      |    |
-|   | x      |      |    |
-|    |  x      |      |    |
+| Kohennetze  | x     |    |    |
+| Kompetitive netze | x       |      |    |
+| Rekurriert Netze  | x       |      |    |
+| Pattern Associator  | x      |      |    |
 
 
 
