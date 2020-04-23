@@ -1,3 +1,30 @@
+| Lernregeln | Nicht Fertig | In Bearbeitung | Fertig |
+| :---         |     :---:      |    :---:      |    :---:      |
+|   | x     |    |    |
+|  | x       |      |    |
+|   | x       |      |    |
+|   | x      |      |    |
+|    |  x      |      |    |
+
+| Zellen | Nicht Fertig | In Bearbeitung | Fertig |
+| :---         |     :---:      |    :---:      |    :---:      |
+|   | x     |    |    |
+|  | x       |      |    |
+|   | x       |      |    |
+|   | x      |      |    |
+|    |  x      |      |    |
+
+| Netztypen | Nicht Fertig | In Bearbeitung | Fertig |
+| :---         |     :---:      |    :---:      |    :---:      |
+|   | x     |    |    |
+|  | x       |      |    |
+|   | x       |      |    |
+|   | x      |      |    |
+|    |  x      |      |    |
+
+
+
+
 ## Arten von Neuronalen Netzen 
 | Thema | Nicht Fertig | In Bearbeitung | Fertig |
 | :---         |     :---:      |    :---:      |    :---:      |
