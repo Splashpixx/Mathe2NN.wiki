@@ -1,32 +1,33 @@
 | Lernregeln | Nicht Fertig | In Bearbeitung | Fertig | Deadline |
-| :---         |     :---:      |    :---:      |    :---:      | :---:      |
-| Hopfield-Netz  | x     |    |    |  |
+| :---         |     :---:      |    :---:      |    :---:      |    :---:      |
+| Hopfield-Netz  | x     |    |    |  |  
 | Hebbregel | x       |      |    |  |
 | Deltaregel  | x       |      |    |  |
 | Backpropagation  | x      |      |    |  |
 | Competitive Learning   |  x      |      |    |  |
 
-| Zellen | Nicht Fertig | In Bearbeitung | Fertig |
-| :---         |     :---:      |    :---:      |    :---:      |
-| Input  | x     |    |    |
-| Output | x       |      |    |
-| Recurrent  | x       |      |    |
-| Hidden | x      |      |    |
-| Kernel   |  x      |      |    |
+| Zellen | Nicht Fertig | In Bearbeitung | Fertig | Deadline | 
+| :---         |     :---:      |    :---:      |    :---:      |   :---:      |
+| Input  | x     |    |    |  |
+| Output | x       |      |    |  |
+| Recurrent  | x       |      |    |  |
+| Hidden | x      |      |    |  |
+| Kernel   |  x      |      |    |  |
 
-| Netztypen | Nicht Fertig | In Bearbeitung | Fertig |
-| :---         |     :---:      |    :---:      |    :---:      |
+| Netztypen | Nicht Fertig | In Bearbeitung | Fertig | Deadline |
+| :---         |     :---:      |    :---:      |    :---:      |    :---:      |
 | Kohennetze  | x     |    |    |
-| Kompetitive netze | x       |      |    |
-| Rekurriert Netze  | x       |      |    |
-| Pattern Associator  | x      |      |    |
+| Kompetitive netze | x       |      |    |  |
+| Rekurriert Netze  | x       |      |    |   |
+| Pattern Associator  | x      |      |    |  |
 
-| Probleme | Nicht Fertig | In Bearbeitung | Fertig |
-| :---         |     :---:      |    :---:      |    :---:      |
-| Black Box  | x     |    |    |
-| Overfitting | x       |      |    |
-| Trainingssätze  | x       |      |    |
+| Probleme | Nicht Fertig | In Bearbeitung | Fertig | Deadline |
+| :---         |     :---:      |    :---:      |    :---:      |    :---:      |
+| Black Box  | x     |    |    |  |
+| Overfitting | x       |      |    |   |
+| Trainingssätze  | x       |      |    |   |
 
+## Programming
 
 
 ## Arten von Neuronalen Netzen 
