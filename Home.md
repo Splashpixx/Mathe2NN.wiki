@@ -1,3 +1,4 @@
+## Klaas Marian
 | Lernregeln | Nicht Fertig | In Bearbeitung | Fertig | Deadline |
 | :---         |     :---:      |    :---:      |    :---:      |    :---:      |
 | Hopfield-Netz  | x     |    |    |  |  
@@ -6,6 +7,7 @@
 | Backpropagation  | x      |      |    |  |
 | Competitive Learning   |  x      |      |    |  |
 
+## Thomas
 | Zellen | Nicht Fertig | In Bearbeitung | Fertig | Deadline | 
 | :---         |     :---:      |    :---:      |    :---:      |   :---:      |
 | Input  | x     |    |    |  |
@@ -14,6 +16,7 @@
 | Hidden | x      |      |    |  |
 | Kernel   |  x      |      |    |  |
 
+## Yard Domenic
 | Netztypen | Nicht Fertig | In Bearbeitung | Fertig | Deadline |
 | :---         |     :---:      |    :---:      |    :---:      |    :---:      |
 | Kohennetze  | x     |    |    |
@@ -27,7 +30,8 @@
 | Overfitting | x       |      |    |   |
 | Trainingssätze  | x       |      |    |   |
 
-## Programming
+## Ben
+# Programming
 
 
 ## Arten von Neuronalen Netzen 
