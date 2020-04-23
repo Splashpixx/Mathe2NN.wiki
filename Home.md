@@ -1,10 +1,10 @@
-| Lernregeln | Nicht Fertig | In Bearbeitung | Fertig |
-| :---         |     :---:      |    :---:      |    :---:      |
-| Hopfield-Netz  | x     |    |    |
-| Hebbregel | x       |      |    |
-| Deltaregel  | x       |      |    |
-| Backpropagation  | x      |      |    |
-| Competitive Learning   |  x      |      |    |
+| Lernregeln | Nicht Fertig | In Bearbeitung | Fertig | Personen |
+| :---         |     :---:      |    :---:      |    :---:      | :---:      |
+| Hopfield-Netz  | x     |    |    ||
+| Hebbregel | x       |      |    ||
+| Deltaregel  | x       |      |    ||
+| Backpropagation  | x      |      |    ||
+| Competitive Learning   |  x      |      |    ||
 
 | Zellen | Nicht Fertig | In Bearbeitung | Fertig |
 | :---         |     :---:      |    :---:      |    :---:      |
