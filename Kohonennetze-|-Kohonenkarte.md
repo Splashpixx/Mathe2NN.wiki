@@ -1,5 +1,5 @@
 # Kohonennetze
-
+_Finale version als docx_   
 Kohonennetze -> Erweiterung der kompetitiven Netze
 
 Kohonennetze oder auch 'Self-Organizing Maps' genannt wurde 1982 von Teuvo Kohonen endeckt.
