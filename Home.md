@@ -4,7 +4,7 @@
 | Hopfield-Netz  |      |  x  |    | 29.04.2020 |  
 | Hebbregel |        |  x  |    | 29.04.2020 |
 | Deltaregel  | x       |      |    | 07.05.2020 |
-| Backpropagation  | x      |      |    | 07.05.2020 |
+| Backpropagation  | x      |      |    | 14.05.2020 |
 | Competitive Learning   |  x      |      |    | 07.05.2020 |
 
 ## Thomas
