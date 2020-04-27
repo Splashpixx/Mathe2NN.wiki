@@ -34,10 +34,10 @@
 
 ## Ben
 - Programming
-
-
-
-### Pre project stuff
+  
+  
+  
+# Pre project stuff
 ## Arten von Neuronalen Netzen 
 | Thema | Nicht Fertig | In Bearbeitung | Fertig |
 | :---         |     :---:      |    :---:      |    :---:      |
