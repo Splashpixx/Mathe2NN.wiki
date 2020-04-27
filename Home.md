@@ -9,7 +9,7 @@
 
 ## Thomas
 | Zellen | Nicht Fertig | In Bearbeitung | Fertig | Deadline | 
-| :---         |     :---:      |    :---:      |    :---:      |   :---:      |
+| :---         |     :---:      |    :---:      |    :---:      |   :---:     |
 | Input  |      |  x  |    | 29.04.2020 |
 | Output |        |   x   |    | 29.04.2020 |
 | Recurrent  | x       |      |    | 29.04.2020 |
@@ -18,10 +18,10 @@
 
 ## Yared Domenic
 | Netztypen | Nicht Fertig | In Bearbeitung | Fertig | Deadline |
-| :---         |     :---:      |    :---:      |    :---:      |    :---:      |
-| Kohonennetze  |      |  x  |    | 29.04.2020 |
-| Kompetitive netze |        |   x   |    |   29.04.2020 |
-| Rekurriert Netze  | x       |      |    |  07.05.2020 |
+| :---         |     :---:      |    :---:      |    :---:      |    :---:    |
+| Kohonennetze  |      |    |  x  | 29.04.2020 |
+| Kompetitive netze |    |  x  |    |   29.04.2020 |
+| Rekurrente Netze  | x       |      |    |  07.05.2020 |
 | Pattern Associator  | x      |      |    |  07.05.2020 |
 
 ## x
