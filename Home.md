@@ -31,8 +31,10 @@
 | Overfitting | x       |      |    |   |
 | Trainingssätze  | x       |      |    |   |
 
+
 ## Ben
-# Programming
+- Programming
+
 
 
 ## Arten von Neuronalen Netzen 
