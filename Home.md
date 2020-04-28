@@ -21,8 +21,8 @@
 | :---         |     :---:      |    :---:      |    :---:      |    :---:    |
 | Kohonennetze  |      |    |  x  | 29.04.2020 |
 | Kompetitive netze |    |    |  x |   29.04.2020 |
-| Rekurrente Netze  | x       |      |    |  07.05.2020 |
-| Pattern Associator  | x      |      |    |  07.05.2020 |
+| Rekurrente Netze  |        |  x    |    |  07.05.2020 |
+| Pattern Associator  |       |  x    |    |  07.05.2020 |
 
 ## x
 | Probleme | Nicht Fertig | In Bearbeitung | Fertig | Deadline |
