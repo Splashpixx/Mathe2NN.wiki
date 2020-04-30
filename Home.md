@@ -35,7 +35,13 @@
 
 
 ## Ben
-- Programming
+| Programmteile | Nicht Fertig | In Bearbeitung | Fertig | Deadline |
+| :---         |     :---:      |    :---:      |    :---:      |    :---:      |
+| TF Modell  |      |    |x    |  |
+| Malfläche  |      |    |x    |  |
+| Inputtransformation  |      |    |x    |  |
+| Verbindung  |      |    |x    |  |
+| GUI polish  |      | x   |     | 03.05.2020 |
   
 # Projekt Plan
 
