@@ -17,6 +17,10 @@
 # Netztypen
 
 ## Kohonennetzt
+- https://nanopdf.com/download/neuronale-netze-lehrstuhl-fr-informatik-12_pdf
+- https://www.in.tu-clausthal.de/fileadmin/homes/CIG/courses/Proseminar-2017/soms.pdf
+- http://www.neuronalesnetz.de/kohonennetze1.html
+- https://de.wikipedia.org/wiki/Selbstorganisierende_Karte
 ## Kopeoitive Netze
 ## Recurrent Netze
 - http://www.neuronalesnetz.de/zfs_netztypen.html
