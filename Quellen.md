@@ -1,1 +1,3 @@
-x
+# Lernregeln
+
+## Hopfield-Netz
