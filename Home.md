@@ -1,3 +1,5 @@
+![alt text](https://productivityland.com/wp-content/uploads/fail-safe-way-to-project-planning-scaled.jpg)
+
 ## Klaas Marian (Thomas)
 | Lernregeln | Nicht Fertig | In Bearbeitung | Fertig | Deadline |
 | :---         |     :---:      |    :---:      |    :---:      |    :---:      |
@@ -22,7 +24,7 @@
 | Kohonennetze  |      |    |  x  | 29.04.2020 |
 | Kompetitive netze |    |    |  x |   29.04.2020 |
 | Rekurrente Netze  |        |  x    |    |  07.05.2020 |
-| Pattern Associator  |       |  x    |    |  07.05.2020 |
+| Pattern Associator  |       |      |  x  |  07.05.2020 |
 
 ## x
 | Probleme | Nicht Fertig | In Bearbeitung | Fertig | Deadline |
@@ -35,8 +37,23 @@
 ## Ben
 - Programming
   
-  
-  
+# Projekt Plan
+
+- Phase 1
+  - Literatur sammeln
+  - Überblick verschaffen
+  - Planung
+- Phase 2
+  - Zusammenfassungen Erstellen
+- Phase 3
+  - Dokumentation erstellen
+  - Präsentation erstellen 
+- Phase 4
+  - Präsentation üben
+- Phase 5
+  - Präsentation Halten
+
+
 # Pre project stuff
 ## Arten von Neuronalen Netzen 
 | Thema | Nicht Fertig | In Bearbeitung | Fertig |
