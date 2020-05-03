@@ -41,7 +41,7 @@
 | Malfläche  |      |    |x    |  |
 | Inputtransformation  |      |    |x    |  |
 | Verbindung  |      |    |x    |  |
-| GUI polish  |      | x   |     | 03.05.2020 |
+| GUI polish  |      |    |x    | 03.05.2020 |
   
 # Projekt Plan
 
