@@ -29,5 +29,4 @@
 - https://www.youtube.com/watch?v=6niqTuYFZLQ
 - https://pathmind.com/wiki/recurrent-network-rnn
 - https://arxiv.org/pdf/1506.00019.pdf
-
 ## Pattern Associator
