@@ -32,3 +32,5 @@
 ## Pattern Associator
 - https://imsc.uni-graz.at/modellwoche/2012/FachArbeitPucher.pdf
 - http://www.neuronalesnetz.de/pattern.html
+## Kompetitive Netze
+- http://www.neuronalesnetz.de/kompetitive.html
