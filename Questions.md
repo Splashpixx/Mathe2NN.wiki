@@ -3,3 +3,5 @@
 - Seitenanzahl
 - Vorgegebener Datensatz (Zu wenig)
 - Präsentation
+- Quellen Vorgabe (how to)
+- Literatur Verzeichnis
