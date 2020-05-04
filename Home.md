@@ -3,10 +3,10 @@
 ## Klaas Marian (Thomas)
 | Lernregeln | Nicht Fertig | In Bearbeitung | Fertig | Deadline |
 | :---         |     :---:      |    :---:      |    :---:      |    :---:      |
-| Hopfield-Netz  |      |  x  |    | 29.04.2020 |  
-| Hebbregel |        |  x  |    | 29.04.2020 |
-| Deltaregel  | x       |      |    | 07.05.2020 |
-| Backpropagation  | x      |      |    | 07.05.2020 |
+| Hopfield-Netz  |      |     | x  | 29.04.2020 |  
+| Hebbregel |        |     | x  | 29.04.2020 |
+| Deltaregel  |        |      | x    | 07.05.2020 |
+| Backpropagation  |      |  x    |    | 07.05.2020 |
 | Competitive Learning   |  x      |      |    | 07.05.2020 |
 
 ## Thomas
@@ -14,7 +14,7 @@
 | :---         |     :---:      |    :---:      |    :---:      |   :---:     |
 | Input  |      |   |  x  | 29.04.2020 |
 | Output |        |     |  x | 29.04.2020 |
-| Recurrent  |   |   x   |    | 29.04.2020 |
+| Recurrent  |   |   x  |     | 29.04.2020 |
 | Hidden |       |      |  x  | 07.05.2020 |
 | Kernel   |      |   x   |    | 07.05.2020 |
 
