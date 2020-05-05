@@ -5,3 +5,7 @@
 - Präsentation
 - Quellen Vorgabe (how to)
 - Literatur Verzeichnis
+
+- Table of Content 
+- MNIS
+- Backprobagation
