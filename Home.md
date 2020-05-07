@@ -21,9 +21,9 @@
 ## Yared Domenic
 | Netztypen | Nicht Fertig | In Bearbeitung | Fertig | Deadline |
 | :---         |     :---:      |    :---:      |    :---:      |    :---:    |
-| Kohonennetze  |      |    |  x  | 29.04.2020 |
+| Kohonennetze  |      |    |  Domenic  | 29.04.2020 |
 | Kompetitive netze |    |    |  Yared |   29.04.2020 |
-| Rekurrente Netze  |        |  x    |    |  07.05.2020 |
+| Rekurrente Netze  |        |  Domenic  |    |  07.05.2020 |
 | Pattern Associator  |       |      |  Yared  |  07.05.2020 |
 
 ## To-Do | Jeder
