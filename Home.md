@@ -30,7 +30,7 @@
 | Probleme | Nicht Fertig | In Bearbeitung | Fertig | Deadline |
 | :---         |     :---:      |    :---:      |    :---:      |    :---:      |
 | Backprobagation  |      |  Jeder  |    |  |
-| Overfitting | x       |      |    |   |
+| Overfitting |        |  Ben    |    |   |
 | Trainingssätze  | x       |      |    |   |
 | Loss-Funktionen  | x     |    |    |  |
 | Aktivierungsfunktionen  | x     |    |    |  |
