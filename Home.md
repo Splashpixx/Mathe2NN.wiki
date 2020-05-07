@@ -29,7 +29,7 @@
 ## To-Do | Jeder
 | Probleme | Nicht Fertig | In Bearbeitung | Fertig | Deadline |
 | :---         |     :---:      |    :---:      |    :---:      |    :---:      |
-| Backprobagation  | x     |    |    |  |
+| Backprobagation  |      |  Jeder  |    |  |
 | Overfitting | x       |      |    |   |
 | Trainingssätze  | x       |      |    |   |
 | Loss-Funktionen  | x     |    |    |  |
