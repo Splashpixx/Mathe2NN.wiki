@@ -31,7 +31,7 @@
 | :---         |     :---:      |    :---:      |    :---:      |    :---:      |
 | Backprobagation  |      |  Jeder  |    |  |
 | Overfitting |        |  Ben    |    |   |
-| Trainingssätze  | x       |      |    |   |
+| Trainingssätze  |        |    Marian  |    |   |
 | Loss-Funktionen  | x     |    |    |  |
 | Aktivierungsfunktionen  | x     |    |    |  |
 
