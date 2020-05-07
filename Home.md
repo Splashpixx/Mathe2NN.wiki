@@ -32,7 +32,7 @@
 | Backprobagation  | x     |    |    |  |
 | Overfitting | x       |      |    |   |
 | Trainingssätze  | x       |      |    |   |
-| Löss-Funktionen  | x     |    |    |  |
+| Loss-Funktionen  | x     |    |    |  |
 | Aktivierungsfunktionen  | x     |    |    |  |
 
 
