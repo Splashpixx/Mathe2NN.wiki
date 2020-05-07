@@ -26,12 +26,14 @@
 | Rekurrente Netze  |        |  x    |    |  07.05.2020 |
 | Pattern Associator  |       |      |  x  |  07.05.2020 |
 
-## x
+## To-Do | Jeder
 | Probleme | Nicht Fertig | In Bearbeitung | Fertig | Deadline |
 | :---         |     :---:      |    :---:      |    :---:      |    :---:      |
-| Black Box  | x     |    |    |  |
+| Backprobagation  | x     |    |    |  |
 | Overfitting | x       |      |    |   |
 | Trainingssätze  | x       |      |    |   |
+| Löss-Funktionen  | x     |    |    |  |
+| Aktivierungsfunktionen  | x     |    |    |  |
 
 
 ## Ben
