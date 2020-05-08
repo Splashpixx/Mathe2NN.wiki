@@ -14,9 +14,7 @@
 | :---         |     :---:      |    :---:      |    :---:      |   :---:     |
 | Input  |      |   |  x  | 29.04.2020 |
 | Output |        |     |  x | 29.04.2020 |
-| Recurrent  |   |   x  |     | 29.04.2020 |
 | Hidden |       |      |  x  | 07.05.2020 |
-| Kernel   |      |   x   |    | 07.05.2020 |
 
 ## Yared Domenic
 | Netztypen | Nicht Fertig | In Bearbeitung | Fertig | Deadline |
@@ -33,7 +31,7 @@
 | Overfitting |        |  Ben    |    |   |
 | Trainingssätze  |        |    Marian  |    |   |
 | Loss-Funktionen  | x     |    |    |  |
-| Aktivierungsfunktionen  | x     |    |    |  |
+| Aktivierungsfunktionen  | Thomas     |    |    |  |
 
 
 ## Ben
