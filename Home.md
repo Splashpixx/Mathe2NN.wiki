@@ -31,7 +31,7 @@
 | Overfitting |        |  Ben    |    |   |
 | Trainingssätze  |        |    Marian  |    |   |
 | Loss-Funktionen  | x     |    |    |  |
-| Aktivierungsfunktionen  | Thomas     |    |    |  |
+| Aktivierungsfunktionen  |       |  Thomas  |    |  |
 
 
 ## Ben
