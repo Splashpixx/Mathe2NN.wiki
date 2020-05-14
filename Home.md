@@ -27,11 +27,11 @@
 ## To-Do | Jeder
 | Probleme | Nicht Fertig | In Bearbeitung | Fertig | Deadline |
 | :---         |     :---:      |    :---:      |    :---:      |    :---:      |
-| Backprobagation  |      |  Jeder  |    |  |
-| Overfitting |        |  Ben    |    |   |
-| Trainingssätze  |        |    Marian  |    |   |
-| Loss-Funktionen  | x     |    |    |  |
-| Aktivierungsfunktionen  |       |  Thomas  |    |  |
+| Backprobagation  |      |  Domenic  |    | 21.05.2020 |
+| Overfitting |        |  Ben    |    |  21.05.2020 |
+| Trainingssätze  |        |    Marian  |    | 21.05.2020  |
+| Loss-Funktionen  | x     |    |    | 21.05.2020 |
+| Aktivierungsfunktionen  |       |  Thomas  |    | 21.05.2020 |
 
 
 ## Ben
