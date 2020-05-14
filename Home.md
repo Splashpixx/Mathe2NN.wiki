@@ -59,6 +59,15 @@
 - Phase 5
   - Präsentation Halten
 
+# Präsentationsplan
+
+1. Layer
+2. Trainingssätze / Probleme
+3. Perzeptron
+4. Delta-regel
+5. Feed-Forward
+6. Backprobagation
+7. Programm
 
 # Pre project stuff
 ## Arten von Neuronalen Netzen 
