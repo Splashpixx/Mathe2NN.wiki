@@ -62,7 +62,13 @@
 # Präsentationsplan
 
 1. Layer
-2. Trainingssätze / Probleme
+- Input
+- Hiddn
+- Output
+2. Datensätze
+- Trainingssätze
+- Probleme
+- Overfitting
 3. Perzeptron
 4. Delta-regel
 5. Feed-Forward
