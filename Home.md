@@ -68,7 +68,7 @@
 2. Datensätze
 - Trainingssätze
 - Probleme
-- Overfitting
+2.5 Overfitting
 3. Perzeptron
 4. Delta-regel
 5. Feed-Forward
