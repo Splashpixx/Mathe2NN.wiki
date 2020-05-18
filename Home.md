@@ -12,9 +12,9 @@
 ## Thomas
 | Zellen | Nicht Fertig | In Bearbeitung | Fertig | Deadline | 
 | :---         |     :---:      |    :---:      |    :---:      |   :---:     |
-| Input  |      |   |  x  | 29.04.2020 |
-| Output |        |     |  x | 29.04.2020 |
-| Hidden |       |      |  x  | 07.05.2020 |
+| Input  |      |   |  Thomas  | 29.04.2020 |
+| Output |        |     |  Thomas  | 29.04.2020 |
+| Hidden |       |      |  Thomas  | 07.05.2020 |
 
 ## Yared Domenic
 | Netztypen | Nicht Fertig | In Bearbeitung | Fertig | Deadline |
@@ -31,7 +31,7 @@
 | Overfitting |        |  Ben    |    |  21.05.2020 |
 | Trainingssätze  |        |    Marian  |    | 21.05.2020  |
 | Loss-Funktionen  | x     |    |    | 21.05.2020 |
-| Aktivierungsfunktionen  |       |  Thomas  |    | 21.05.2020 |
+| Aktivierungsfunktionen  |       |    |  Thomas   | 21.05.2020 |
 
 
 ## Ben
