@@ -106,6 +106,20 @@ Die Propagation kann man in 4 schritte aufteilen\\
 4. Zuletzt kann die Netzausgabe am Output-Layer abgelesen werden.\\
 
 
+%EinzRegel
+\subsection{Delta-Regel}
+Die Delta-Regel oder auch Perzeptron-Lernregel ist nur für einschichtige Perzeptronen definiert. Die Delta-Regel berechnet eine Veränderung von Gewichtungen anhand des Einflusses der an der Verbindung beteiligten Neuronen auf den Fehler. Die Gewichtungsänderungen ergeben sich wie folgt:\\
+1. Eine Eingabe dessen Ausgabe bekannt ist wird  durch das netz propagiert\\
+2. Für jedes Ausgabe-Neuron \(U_j wird\) \(\delta_j\) berechnet: $\delta_j = (p_j - o_j) $\\
+3. Die Gewichtungsänderung \(\Delta w_{ij}\) für jede Gewichtung ergibt sich nun aus: 
+\( \Delta w_{ij} = \delta_j o_i \varepsilon \) 
+dabei ist \(\varepsilon \in R\) die sogenannte Lernrate, welche die Intensität des Trainings angibt.\\
+\hfill\break
+Die Gewichtungsanpassung selbst geschieht letztendlich durch:
+\[
+W_{ij}^{neu} = W_{ij} + \Delta W_{ij}\mathbb{N}
+\]
+
 ### Quellen
 
 - https://de.wikipedia.org/wiki/Perzeptron
