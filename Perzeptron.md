@@ -95,6 +95,17 @@ Ein Bias-Neuron ist kein Neuron im eigentlichen Sinne, sondern hat immer einen k
 Da- durch, dass ein Bias-Neuron immer kon- stant ist, aber trotzdem variable Gewich- tungen hat, fungiert es als dynamischer Schwellenwert und kann die Ausgabe dadurch positiv beeinflussen.
 Bias-Neuroren haben keine Eingänge, kön- nen also nicht das Ziel einer Verbindung sein
 
+
+\subsection{Propagation}
+Mit Propagation meint man dass man das Netz Testet, also vom input layer über den hiddn layer bis zum Output layer  
+Die Propagation kann man in 4 schritte aufteilen\\
+\hfill\break
+1. Eingabe wird in den Input-Layer kopiert\\
+2. Für jeden Hidden-Layer wird beginnend mit dem ersten, für jedes enthaltene Neuron mit der Vorschrift aus die Ausgabe bestimmt. Dabei dient die Ausgabe der berechneten Schicht als Eingabe der nächsten Schicht\\
+3. Es wird für jedes Neuron im Output- Layer mit die Ausgabe bestimmt. Die Eingaben für die Berechnung sind entweder die berechnete Ausgabe des letzten Hidden-Layers, oder in einem einschichtigen Perzeptron die Werte des Input-Layers\\
+4. Zuletzt kann die Netzausgabe am Output-Layer abgelesen werden.\\
+
+
 ### Quellen
 
 - https://de.wikipedia.org/wiki/Perzeptron
