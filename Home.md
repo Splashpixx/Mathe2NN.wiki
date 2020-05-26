@@ -28,7 +28,7 @@
 ## To-Do | Jeder
 | Probleme | Nicht Fertig | In Bearbeitung | Fertig | Deadline |
 | :---         |     :---:      |    :---:      |    :---:      |    :---:      |
-| Backprobagation  |      |  klaas  |    | 21.05.2020 |
+| Backprobagation  |      |  Alle  |    | 21.05.2020 |
 | Overfitting |        |      | Ben    |  21.05.2020 |
 | Trainingssätze  |        |    Marian  |    | 21.05.2020  |
 | Loss-Funktionen  | x     |    |    | 21.05.2020 |
