@@ -23,11 +23,12 @@
 | Kompetitive netze |    |    |  Yared |   29.04.2020 |
 | Rekurrente Netze  |        |  Domenic  |    |  07.05.2020 |
 | Pattern Associator  |       |      |  Yared  |  07.05.2020 |
+| Perzeptron | | | Domenic | |
 
 ## To-Do | Jeder
 | Probleme | Nicht Fertig | In Bearbeitung | Fertig | Deadline |
 | :---         |     :---:      |    :---:      |    :---:      |    :---:      |
-| Backprobagation  |      |  Domenic  |    | 21.05.2020 |
+| Backprobagation  |      |  klaas  |    | 21.05.2020 |
 | Overfitting |        |      | Ben    |  21.05.2020 |
 | Trainingssätze  |        |    Marian  |    | 21.05.2020  |
 | Loss-Funktionen  | x     |    |    | 21.05.2020 |
